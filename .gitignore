@@ -65,3 +65,27 @@ desktop.ini
 coverage/
 playwright-report/
 test-results/
+
+# AI training environment
+ai/.venv/
+
+# Local datasets
+ai/datasets/raw/
+ai/datasets/processed/
+
+# Training outputs
+ai/artifacts/
+ai/backups/
+
+# Local notebook checkpoints
+ai/notebooks/.ipynb_checkpoints/
+
+# TensorFlow logs
+ai/logs/
+ai/tensorboard/
+
+# Model weights
+*.weights.h5
+*.keras
+*.h5
+*.hdf5

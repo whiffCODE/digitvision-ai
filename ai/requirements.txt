@@ -1,0 +1,11 @@
+tensorflow==2.21.0
+numpy==2.3.5
+matplotlib==3.10.8
+scikit-learn==1.8.0
+pandas>=2.2,<4
+seaborn>=0.13,<0.14
+pillow>=11,<13
+jupyterlab>=4,<5
+ipykernel>=6,<8
+pytest>=8,<10
+ruff>=0.14,<1
