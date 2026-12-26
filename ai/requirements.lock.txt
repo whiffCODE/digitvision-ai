@@ -72,6 +72,7 @@ nbformat==5.11.1
 nest-asyncio2==1.7.4
 notebook_shim==0.2.4
 numpy==2.3.5
+opencv-python-headless==4.13.0.92
 opt_einsum==3.4.0
 optree==0.20.0
 overrides==7.7.0

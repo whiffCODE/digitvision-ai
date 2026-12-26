@@ -89,3 +89,9 @@ ai/tensorboard/
 *.keras
 *.h5
 *.hdf5
+
+# Local handwriting samples
+ai/samples/
+
+# Preprocessing outputs
+ai/artifacts/segmentation/
